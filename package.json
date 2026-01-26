@@ -82,7 +82,7 @@
     "js-cookie": "^3.0.5",
     "jsm-logger": "^2.1.17",
     "levelup-sdk": "^2.2.46",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "lucide-react": "^0.560.0",
     "motion": "^12.23.26",
     "next": "16.0.8",
